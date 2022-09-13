@@ -1,1 +1,1 @@
-* My only concern is the group assignment, I assume its based on our wants but an option to switch projects might be a nice idea
+* My only concern is the group assignment, I assume its based on our skills but an option to switch projects might be a nice idea
